@@ -11,7 +11,7 @@ class Player:
         self.health -= 10
 
     # TODO: ADD MEDICINE TYPE
-    def heal(self: Player, medicine_type: str):
+    def heal(self: Player, medicine_type):
         # TODO: PLAYER HEALS BASED ON MEDICINE TYPE
         self.health += 10
 
