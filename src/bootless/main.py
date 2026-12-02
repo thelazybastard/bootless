@@ -9,9 +9,6 @@ def main() -> None:
         print("Usage: uv run bootless start")
 
 
-
-
-
 def validate_args(argument: list[str]):
     return len(argument) == 2 and argument[1].strip().lower() == "start"
 
